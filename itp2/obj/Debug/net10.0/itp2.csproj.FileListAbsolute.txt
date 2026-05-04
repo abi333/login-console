@@ -1,0 +1,14 @@
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\bin\Debug\net10.0\itp2.exe
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\bin\Debug\net10.0\itp2.deps.json
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\bin\Debug\net10.0\itp2.runtimeconfig.json
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\bin\Debug\net10.0\itp2.dll
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\bin\Debug\net10.0\itp2.pdb
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.AssemblyInfoInputs.cache
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.AssemblyInfo.cs
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.csproj.CoreCompileInputs.cache
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.dll
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\refint\itp2.dll
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.pdb
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\itp2.genruntimeconfig.cache
+C:\Users\abish\OneDrive\Desktop\software engineering assibgment\itp2\itp2\obj\Debug\net10.0\ref\itp2.dll
